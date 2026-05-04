@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: bill-splitter
+
+server:
+  port: 8080
+
+# Logging level — change to DEBUG to see more detail when troubleshooting
+logging:
+  level:
+    com.example.billsplitter: INFO
